@@ -30,6 +30,7 @@ Say "[1/5] Node.js $(& node -v) OK" 'Green'
 # 2. 複製 server.js
 New-Item -ItemType Directory -Force -Path $installDir | Out-Null
 Copy-Item (Join-Path $here 'server.js') (Join-Path $installDir 'server.js') -Force
+if (Test-Path (Join-Path $here 'rules.txt')) { Copy-Item (Join-Path $here 'rules.txt') (Join-Path $installDir 'rules.txt') -Force }
 Say "[2/5] 已安裝到 $installDir" 'Green'
 
 # 3. 找 Claude 桌面版的設定檔位置（找有 'Local State' 的資料夾，取最近使用的）
