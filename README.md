@@ -17,6 +17,7 @@
   - [docs/取得API金鑰.md](docs/取得API金鑰.md)：各家 key 的申請步驟、會遇到的畫面
   - [docs/常見問題.md](docs/常見問題.md)：工具沒出現、出錯怎麼辦
   - [docs/進階設定.md](docs/進階設定.md)：換模型、手動設定、運作原理
+  - [docs/雲端版.md](docs/雲端版.md)：放到 Cloudflare，手機、網頁版 Claude 也能用
 
 ## 這是什麼
 

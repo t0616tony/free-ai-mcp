@@ -1,0 +1,10 @@
+# free-ai 雲端版（Cloudflare Worker）設定
+# API key 與 MCP_SECRET 一律用 Cloudflare 後台的 Secrets 設定，不要寫在這裡
+name = "free-ai-mcp"
+main = "worker/index.js"
+compatibility_date = "2025-11-01"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.txt"]
+fallthrough = true
